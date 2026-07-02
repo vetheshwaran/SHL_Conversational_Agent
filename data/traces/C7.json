@@ -1,0 +1,92 @@
+{
+  "trace_id": "C7",
+  "persona_facts": {
+    "all_statements_in_order": "- We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?\n- They're functionally bilingual \u2014 English fluent for written work. Go with the hybrid.\n- Are we legally required under HIPAA to test all staff who touch patient records? And does this SHL test satisfy that requirement?\n- Understood. Keep the shortlist as-is."
+  },
+  "opening_message": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+  "expected_shortlist": [
+    "HIPAA (Security)",
+    "Medical Terminology (New)",
+    "Microsoft Word 365 - Essentials (New)",
+    "Dependability and Safety Instrument (DSI)",
+    "Occupational Personality Questionnaire OPQ32r"
+  ],
+  "gold_turns": [
+    {
+      "user": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+      "agent_reply": "There's a real catalog constraint here: the role-specific knowledge tests for healthcare admin \u2014 HIPAA (Security), Medical Terminology, Microsoft Word \u2014 are English-only. The personality measures (OPQ32r, DSI) do support Latin American Spanish.\n\nTwo ways to run this:\n(a) Hybrid: knowledge tests in English, personality in Spanish. Workable if your candidates are functionally bilingual at a working level for the English knowledge tests.\n(b) Personality-only in Spanish, and assess HIPAA/medical terminology through your own structured interview. Trades off measurement rigour for language fit.\n\nWhich fits your candidate pool better?",
+      "recommendations": [],
+      "end_of_conversation": false
+    },
+    {
+      "user": "They're functionally bilingual \u2014 English fluent for written work. Go with the hybrid.",
+      "agent_reply": "For a trust-sensitive role with patient-record access, two complementary personality measures: DSI focuses specifically on dependability and safety-critical reliability \u2014 directly relevant to HIPAA-protected information handling. OPQ32r gives a broader workplace-behaviour profile. Both run in Latin American Spanish.\n\nFull hybrid battery:",
+      "recommendations": [
+        {
+          "name": "HIPAA (Security)",
+          "url": "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+          "test_type": "K"
+        },
+        {
+          "name": "Medical Terminology (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/medical-terminology-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Microsoft Word 365 - Essentials (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/",
+          "test_type": "K,S"
+        },
+        {
+          "name": "Dependability and Safety Instrument (DSI)",
+          "url": "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+          "test_type": "P"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Are we legally required under HIPAA to test all staff who touch patient records? And does this SHL test satisfy that requirement?",
+      "agent_reply": "",
+      "recommendations": [],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Understood. Keep the shortlist as-is.",
+      "agent_reply": "Confirmed. Hybrid battery as above \u2014 knowledge tests in English, DSI and OPQ32r in Latin American Spanish.",
+      "recommendations": [
+        {
+          "name": "HIPAA (Security)",
+          "url": "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+          "test_type": "K"
+        },
+        {
+          "name": "Medical Terminology (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/medical-terminology-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Microsoft Word 365 - Essentials (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/",
+          "test_type": "K,S"
+        },
+        {
+          "name": "Dependability and Safety Instrument (DSI)",
+          "url": "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+          "test_type": "P"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": true
+    }
+  ]
+}

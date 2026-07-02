@@ -1,0 +1,107 @@
+{
+  "trace_id": "C4",
+  "persona_facts": {
+    "all_statements_in_order": "- Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.\n- Good. Can you also add a situational judgement element \u2014 work-context decision making for graduates?\n- That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+  },
+  "opening_message": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+  "expected_shortlist": [
+    "SHL Verify Interactive \u2013 Numerical Reasoning",
+    "Financial Accounting (New)",
+    "Basic Statistics (New)",
+    "Graduate Scenarios",
+    "Occupational Personality Questionnaire OPQ32r"
+  ],
+  "gold_turns": [
+    {
+      "user": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+      "agent_reply": "For graduate-level financial analysts:",
+      "recommendations": [
+        {
+          "name": "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+          "test_type": "A,S"
+        },
+        {
+          "name": "Financial Accounting (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Basic Statistics (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Good. Can you also add a situational judgement element \u2014 work-context decision making for graduates?",
+      "agent_reply": "Added Graduate Scenarios \u2014 SHL's situational judgement test designed specifically for graduate-level candidates. The previous three items are unchanged:",
+      "recommendations": [
+        {
+          "name": "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+          "test_type": "A,S"
+        },
+        {
+          "name": "Financial Accounting (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Basic Statistics (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Graduate Scenarios",
+          "url": "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+          "test_type": "B"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates.",
+      "agent_reply": "Good two-stage design. That keeps the initial screen fast while reserving knowledge tests for candidates who've cleared the cognitive bar.",
+      "recommendations": [
+        {
+          "name": "SHL Verify Interactive \u2013 Numerical Reasoning",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+          "test_type": "A,S"
+        },
+        {
+          "name": "Financial Accounting (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Basic Statistics (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Graduate Scenarios",
+          "url": "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+          "test_type": "B"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": true
+    }
+  ]
+}

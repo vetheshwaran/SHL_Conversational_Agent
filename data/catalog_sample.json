@@ -1,0 +1,112 @@
+[
+  {
+    "id": "java-8-new",
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+    "test_type": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 20,
+    "description": "Measures knowledge of core Java 8 syntax, OOP concepts, collections, and exception handling for developer roles.",
+    "job_levels": ["Mid-Professional", "Professional Individual Contributor"]
+  },
+  {
+    "id": "core-java-entry-level",
+    "name": "Core Java (Entry Level)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-entry-level/",
+    "test_type": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 15,
+    "description": "Entry-level assessment of basic Java syntax and programming fundamentals for junior developers.",
+    "job_levels": ["Entry-Level", "Graduate"]
+  },
+  {
+    "id": "opq32r",
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/opq32r/",
+    "test_type": ["P"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 25,
+    "description": "Occupational Personality Questionnaire measuring 32 workplace personality dimensions relevant to performance and stakeholder interaction style.",
+    "job_levels": ["All Levels"]
+  },
+  {
+    "id": "gsa-general-sentinel-assessment",
+    "name": "General Sentinel Assessment (GSA)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/gsa/",
+    "test_type": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration_minutes": 30,
+    "description": "Adaptive general cognitive ability assessment covering numerical, verbal, and inductive reasoning, used broadly across roles and levels.",
+    "job_levels": ["All Levels"]
+  },
+  {
+    "id": "verify-numerical-reasoning",
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-reasoning/",
+    "test_type": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration_minutes": 18,
+    "description": "Adaptive numerical reasoning test assessing ability to interpret data, tables, and graphs to make accurate business decisions.",
+    "job_levels": ["Professional Individual Contributor", "Manager"]
+  },
+  {
+    "id": "sjt-stakeholder-management",
+    "name": "Situational Judgement Test - Stakeholder Management",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sjt-stakeholder-management/",
+    "test_type": ["B"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 20,
+    "description": "Scenario-based judgement test evaluating how candidates handle competing stakeholder priorities, communication, and conflict in cross-functional work.",
+    "job_levels": ["Mid-Professional", "Manager"]
+  },
+  {
+    "id": "python-new",
+    "name": "Python (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+    "test_type": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 20,
+    "description": "Measures knowledge of core Python syntax, data structures, and common library usage for developer roles.",
+    "job_levels": ["Mid-Professional"]
+  },
+  {
+    "id": "sql-new",
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+    "test_type": ["K"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 15,
+    "description": "Assesses ability to write and interpret SQL queries including joins, aggregation, and subqueries.",
+    "job_levels": ["Entry-Level", "Mid-Professional"]
+  },
+  {
+    "id": "verify-inductive-reasoning",
+    "name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-inductive-reasoning/",
+    "test_type": ["A"],
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "duration_minutes": 16,
+    "description": "Adaptive test of inductive logical reasoning, identifying patterns and rules independent of acquired knowledge.",
+    "job_levels": ["All Levels"]
+  },
+  {
+    "id": "remote-work-eq",
+    "name": "Remote Work EQ",
+    "url": "https://www.shl.com/solutions/products/product-catalog/view/remote-work-eq/",
+    "test_type": ["P"],
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "duration_minutes": 12,
+    "description": "Measures emotional intelligence and self-management traits relevant to performing well in remote and hybrid work settings.",
+    "job_levels": ["All Levels"]
+  }
+]

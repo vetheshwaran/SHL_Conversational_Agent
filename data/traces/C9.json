@@ -1,0 +1,235 @@
+{
+  "trace_id": "C9",
+  "persona_facts": {
+    "all_statements_in_order": "- Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?\n\n\"Senior Full-Stack Engineer \u2014 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"\n- Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. Angular is occasional \u2014 they'd review frontend PRs but not own features.\n- Senior IC. They lead design on their own services but don't manage other engineers directly.\n- Add AWS and Docker. Drop REST \u2014 the API design signal will already come through in Spring and the live interview.\n- On Java \u2014 they'd be working on existing services, not greenfield. Is the Advanced level the right pick?\n- Do we really need Verify G+ on top of all the technical tests? Feels redundant.\n- Keep Verify G+. Locking it in."
+  },
+  "opening_message": "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?\n\n\"Senior Full-Stack Engineer \u2014 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"",
+  "expected_shortlist": [
+    "Core Java (Advanced Level) (New)",
+    "Spring (New)",
+    "SQL (New)",
+    "Amazon Web Services (AWS) Development (New)",
+    "Docker (New)",
+    "SHL Verify Interactive G+",
+    "Occupational Personality Questionnaire OPQ32r"
+  ],
+  "gold_turns": [
+    {
+      "user": "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?\n\n\"Senior Full-Stack Engineer \u2014 5+ years across Core Java, Spring, REST API design, Angular, SQL/relational databases, AWS deployment, and Docker. Will own end-to-end microservice delivery, contribute to architectural decisions, and mentor mid-level engineers. Strong CI/CD and cloud-native experience required.\"",
+      "agent_reply": "That JD spans seven distinct areas \u2014 Core Java, Spring, REST APIs, Angular, SQL, AWS, and Docker. The catalog has dedicated knowledge tests for each. A focused recommendation needs to know what the candidate will actually own. To narrow this down:\n\nIs this a backend-leaning role (Java / Spring / SQL heavy) or a frontend-heavy role or a true balanced full-stack role with significant Angular work?",
+      "recommendations": [],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. Angular is occasional \u2014 they'd review frontend PRs but not own features.",
+      "agent_reply": "Understood \u2014 Java, Spring, and SQL as primary; Angular as secondary review-only. One more question before I shape the battery: is the seniority closer to a senior IC (deep backend ownership, leads design on their service) or a tech lead (sets architecture across services, reviews other engineers' work)? That changes whether we lean on a knowledge-heavy battery or add a leadership/scenarios layer.",
+      "recommendations": [],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Senior IC. They lead design on their own services but don't manage other engineers directly.",
+      "agent_reply": "For a senior IC backend engineer with Java / Spring / SQL primary and Angular secondary, here's a first shortlist focused on what they'll actually own:",
+      "recommendations": [
+        {
+          "name": "Core Java (Advanced Level) (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Spring (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "RESTful Web Services (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/restful-web-services-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SQL (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SHL Verify Interactive G+",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "test_type": "A"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Add AWS and Docker. Drop REST \u2014 the API design signal will already come through in Spring and the live interview.",
+      "agent_reply": "Updated \u2014 REST out, AWS and Docker in:",
+      "recommendations": [
+        {
+          "name": "Core Java (Advanced Level) (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Spring (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SQL (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Amazon Web Services (AWS) Development (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Docker (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SHL Verify Interactive G+",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "test_type": "A"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "On Java \u2014 they'd be working on existing services, not greenfield. Is the Advanced level the right pick?",
+      "agent_reply": "Yes. Advanced covers concurrency, JVM internals, performance tuning, and the kind of design-level Java that comes up when extending production microservices \u2014 which matches \"owns end-to-end microservice delivery\". The Entry-Level test is calibrated for graduate hires reading and modifying existing code, which undershoots a senior IC. Keeping Advanced.",
+      "recommendations": [
+        {
+          "name": "Core Java (Advanced Level) (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Spring (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SQL (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Amazon Web Services (AWS) Development (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Docker (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SHL Verify Interactive G+",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "test_type": "A"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Do we really need Verify G+ on top of all the technical tests? Feels redundant.",
+      "agent_reply": "Not redundant \u2014 they measure different things. The technical tests confirm the candidate already knows the stack. Verify G+ measures general reasoning ability, which predicts how quickly they'll learn parts of the stack they haven't seen and adapt when production throws something unfamiliar at them. For a senior IC making architectural calls, that signal matters. That said, if you want a leaner shortlist, dropping Verify G+ is a valid tradeoff and the battery still stands. Your call.",
+      "recommendations": [
+        {
+          "name": "Core Java (Advanced Level) (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Spring (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SQL (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Amazon Web Services (AWS) Development (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Docker (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SHL Verify Interactive G+",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "test_type": "A"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": false
+    },
+    {
+      "user": "Keep Verify G+. Locking it in.",
+      "agent_reply": "Final battery \u2014 Java Advanced, Spring, SQL, AWS, and Docker as the technical core; Verify G+ for reasoning; OPQ32r for personality fit on a senior IC who'll mentor and contribute to architecture.",
+      "recommendations": [
+        {
+          "name": "Core Java (Advanced Level) (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Spring (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/spring-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SQL (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Amazon Web Services (AWS) Development (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "Docker (New)",
+          "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+          "test_type": "K"
+        },
+        {
+          "name": "SHL Verify Interactive G+",
+          "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+          "test_type": "A"
+        },
+        {
+          "name": "Occupational Personality Questionnaire OPQ32r",
+          "url": "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+          "test_type": "P"
+        }
+      ],
+      "end_of_conversation": true
+    }
+  ]
+}
